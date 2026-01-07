@@ -1,0 +1,10 @@
+C:\Users\HP\source\repos\frmCalculatrice\frmCalculatrice\bin\Debug\frmCalculatrice.exe.config
+C:\Users\HP\source\repos\frmCalculatrice\frmCalculatrice\bin\Debug\frmCalculatrice.exe
+C:\Users\HP\source\repos\frmCalculatrice\frmCalculatrice\bin\Debug\frmCalculatrice.pdb
+C:\Users\HP\source\repos\frmCalculatrice\frmCalculatrice\obj\Debug\frmCalculatrice.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\frmCalculatrice\frmCalculatrice\obj\Debug\frmCalculatrice.frmCalculatrice.resources
+C:\Users\HP\source\repos\frmCalculatrice\frmCalculatrice\obj\Debug\frmCalculatrice.Properties.Resources.resources
+C:\Users\HP\source\repos\frmCalculatrice\frmCalculatrice\obj\Debug\frmCalculatrice.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\frmCalculatrice\frmCalculatrice\obj\Debug\frmCalculatrice.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\frmCalculatrice\frmCalculatrice\obj\Debug\frmCalculatrice.exe
+C:\Users\HP\source\repos\frmCalculatrice\frmCalculatrice\obj\Debug\frmCalculatrice.pdb
